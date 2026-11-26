@@ -853,7 +853,7 @@ public class JNEBlocks {
 
     public static final Supplier<Block> BLACK_STAINED_REDSTONE_LAMP = registerBlock("black_stained_redstone_lamp", () ->
             new RedstoneLampBlock(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_BLACK).strength(0.3F).sound(SoundType.GLASS)
-                    .lightLevel(state -> state.getValue(RedstoneLampBlock.LIT) ? 15 : 0)));
+                    .lightLevel(state -> state.getValue(RedstoneLampBlock.LIT) ? 2 : 0)));
 
     public static void init(IEventBus eventBus) {
         registerAliases();

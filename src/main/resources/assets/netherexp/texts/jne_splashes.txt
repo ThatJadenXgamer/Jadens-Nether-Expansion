@@ -8,10 +8,10 @@
 [JNE]Cerebrage? finally something to fill my head!
 [JNE]Cardichoke? finally something to fill my heart!
 [JNE]Alex dinosaurio!
-[JNE]She pumps on my charge till I shotgun!
+[JNE]She pumps on my charge till I shotgun.
 [JNE]Light my Treacherous Candles!
 [JNE]Ender Expansion does not exist!
-[JNE]Quite the Enigma!
+[JNE]Quite the Enigma!... Say that again?
 [JNE]#0000ff
 [JNE]1.22 is not real... :wilt:
 [JNE]Big Woke!
@@ -19,8 +19,10 @@
 [JNE]Mpregboard!
 [JNE]YAOI mod coming soon!
 [JNE]YAOI mod: now with Yuri!
+[JNE]Those unaware, YAOI mod is short for "Yet Another Overworld Improvement" Mod.
 [JNE]I want to make a datapack! I was then shot 57 times.
 [JNE]Powered by Elysium API!
+[JNE]Developed on Asphodel Gradle!
 [JNE]JNE will be nearly as big as your mother!
 [JNE]The darkest pit of the nether is open for business!
 [JNE]0% Piss Bamboo!
@@ -37,17 +39,16 @@
 [JNE]Also try Luminous Nether!
 [JNE]Also try Nether Descent!
 [JNE]Jaden makes my nether expand!
-[JNE]Throw it back warphopper- NOT LIKE THAT!
+[JNE]Throw it back warphopper- NO, NOT LIKE THAT!
 [JNE]Only stupid people use expansion medicine.
 [JNE]JNE Adds farming to not be labeled as a FNaF mod.
 [JNE]Thanos needs siblings!
 [JNE]HATE. LET ME TELL YOU HOW MUCH I'VE COME TO HATE THOSE CRIMSON MOSQUITOS SINCE I BEGAN TO LIVE. THERE ARE 387.44 MILLION MILES OF PRINTED CIRCUITS IN WAFER THIN LAYERS THAT FILL MY COMPLEX. IF THE WORD HATE WAS ENGRAVED ON EACH NANOANGSTROM OF THOSE HUNDREDS OF MILLIONS OF MILES IT WOULD NOT EQUAL ONE ONE-BILLIONTH OF THE HATE I FEEL FOR THOSE MOSQUITOS AT THIS MICRO-INSTANT FOR YOU. HATE. HATE.
-[JNE]Simmons?
-[JNE]Treachery?
-[JNE]Did you know? Banshees are transgender!
+[JNE]The Wither once had a name too, "Simmons"!
+[JNE]Did you know? Banshees are technically transgender!
 [JNE]Also try Endless Encore!
 [JNE]Also try Hominid!
-[JNE]Wisp mint slushy!
+[JNE]Care for a wisp mint slushy?
 [JNE]Vessel? yeah, alright Sleep Token!
 [JNE]gay boys text me!
 [JNE]gay girls text me!
@@ -56,3 +57,6 @@
 [JNE]FRAUD THIRD /// DISINTEGRATION LOOP
 [JNE]The Ecto Slab Lesbian Polycule!
 [JNE]Slick and Sticky!
+[JNE]Something is... different up on the roof...
+[JNE]Stevekind is Dead, Experience is Fuel, The Nether is Full!
+[JNE]This mod is actually a parasite!

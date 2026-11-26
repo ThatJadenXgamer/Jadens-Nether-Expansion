@@ -48,12 +48,6 @@ repositories {
     }
 
     maven { url 'https://jitpack.io' }
-
-    // Add repositories to retrieve artifacts from in here.
-    // You should only use this when depending on other mods because
-    // Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-    // See https://docs.gradle.org/current/userguide/declaring_repositories.html
-    // for more information about repositories.
 }
 
 base {
@@ -67,8 +61,6 @@ neoForge {
         version = neoforge_version
         disableRecompilation = false
     }
-    // Validate AT files and raise errors when they have invalid targets
-    // validateAccessTransformers = true
 
     parchment {
         mappingsVersion = parchment_mappings_version
@@ -114,8 +106,8 @@ configurations {
 }
 
 dependencies {
-    //implementation "com.github.ThatJadenXgamer:Elysium:1.2.0-alpha.8"
-    implementation name: "ElysiumAPI-1.21.1-$elysium_version" //jitpack is being a bitch and not allowing implementation
+    implementation name: "ElysiumAPI-1.21.1-$elysium_version"
+    annotationProcessor name: "ElysiumAPI-1.21.1-$elysium_version"
 
     implementation("team.lodestar.lodestone:lodestone:$lodestone_version")
     jarJar(implementation("com.terraformersmc:biolith-neoforge:$biolith_version"))
@@ -152,10 +144,9 @@ publishing {
 }
 
 tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+    options.encoding = 'UTF-8'
 }
 
-// IDEA no longer automatically downloads sources/javadoc jars for dependencies, so we need to explicitly enable the behavior.
 idea {
     module {
         downloadSources = true

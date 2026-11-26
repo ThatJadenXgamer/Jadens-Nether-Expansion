@@ -3,7 +3,7 @@
   "values": [
     "#minecraft:skeletons"
   ],
-  "remove": [
+  "elysium_remove": [
     "minecraft:wither_skeleton"
   ]
 }

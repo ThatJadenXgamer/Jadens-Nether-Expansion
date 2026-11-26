@@ -1,0 +1,38 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by @ThatJadenXgamer",
+	"textures": {
+		"3": "netherexp:block/lava_blister"
+	},
+	"elements": [
+		{
+			"from": [6, 5, 14],
+			"to": [10, 11, 16],
+			"faces": {
+				"north": {"uv": [2, 2, 6, 8], "texture": "#3"},
+				"east": {"uv": [0, 2, 2, 8], "texture": "#3"},
+				"south": {"uv": [8, 2, 12, 8], "texture": "#3"},
+				"west": {"uv": [6, 2, 8, 8], "texture": "#3"},
+				"up": {"uv": [6, 2, 2, 0], "texture": "#3"},
+				"down": {"uv": [10, 0, 6, 2], "texture": "#3"}
+			}
+		},
+		{
+			"from": [4, 4, 15.9],
+			"to": [12, 12, 15.9],
+			"faces": {
+				"north": {"uv": [0, 8, 8, 16], "texture": "#3"},
+				"south": {"uv": [8, 8, 16, 16], "texture": "#3"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1]
+		}
+	]
+}
